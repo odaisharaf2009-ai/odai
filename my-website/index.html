@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Odai Hamza Sharaf | Hyundai Ioniq</title>
+
+<style>
+:root{
+    --main:#d70b2d;
+    --dark:#081c3a;
+    --bg:#f4f7fb;
+    --card:#ffffff;
+    --text:#222;
+}
+
+body.dark{
+    --bg:#0f172a;
+    --card:#1e293b;
+    --text:#f1f5f9;
+}
+
+*{box-sizing:border-box}
+
+body{
+    margin:0;
+    font-family:"Segoe UI",Tahoma,Arial;
+    background:var(--bg);
+    color:var(--text);
+    direction:rtl;
+    line-height:1.8;
+    transition:0.3s;
+}
+
+/* SIDEBAR */
+.sidebar{
+    position:fixed;
+    right:0;
+    top:0;
+    width:240px;
+    height:100%;
+    background:var(--dark);
+    color:white;
+    padding:25px;
+}
+
+.sidebar h2{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.sidebar small{
+    display:block;
+    text-align:center;
+    opacity:0.7;
+    margin-bottom:25px;
+}
+
+.sidebar a, .sidebar button{
+    display:block;
+    width:100%;
+    color:white;
+    text-decoration:none;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:10px;
+    border:none;
+    background:transparent;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.sidebar a:hover,
+.sidebar button:hover{
+    background:var(--main);
+}
+
+/* MAIN */
+.main{
+    margin-right:240px;
+}
+
+/* HERO */
+.hero{
+    background:linear-gradient(135deg,var(--main),var(--dark));
+    color:white;
+    padding:100px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero p{
+    font-size:20px;
+    opacity:0.9;
+    max-width:700px;
+    margin:15px auto;
+}
+
+/* SECTIONS */
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+section h2{
+    color:var(--main);
+    text-align:center;
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:var(--card);
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 15px 45px rgba(0,0,0,0.1);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* IMAGE */
+.car-img, .user-img, .car-pic{
+    width:100%;
+    border-radius:22px;
+    margin-top:20px;
+}
+
+/* IMAGE CAPTION */
+.caption{
+    text-align:center;
+    font-style:italic;
+    margin-top:8px;
+    opacity:0.8;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:var(--card);
+    border-radius:20px;
+    overflow:hidden;
+}
+
+th,td{
+    padding:15px;
+    text-align:center;
+}
+
+th{
+    background:var(--main);
+    color:white;
+}
+
+tr:nth-child(even){
+    background:rgba(0,0,0,0.05);
+}
+
+/* AI CHAT */
+.chatbox{
+    background:var(--card);
+    max-width:600px;
+    margin:40px auto;
+    padding:25px;
+    border-radius:25px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.15);
+}
+
+.chat-messages{
+    height:200px;
+    overflow-y:auto;
+    margin-bottom:15px;
+    font-size:15px;
+}
+
+.msg{
+    margin-bottom:10px;
+}
+
+.ai{color:var(--main)}
+.user{font-weight:bold}
+
+.chatbox input{
+    width:100%;
+    padding:12px;
+    border-radius:12px;
+    border:1px solid #ccc;
+}
+
+/* FOOTER */
+footer{
+    background:var(--dark);
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:40px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .sidebar{position:static;width:100%}
+    .main{margin:0}
+}
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <h2>Odai Hamza Sharaf</h2>
+    <small>Smart Car Project</small>
+
+    <a href="#intro">🏁 المقدمة</a>
+    <a href="#about">🚗 عن Ioniq</a>
+    <a href="#compare">📊 المقارنة</a>
+    <a href="#gallery">📷 الصور</a>
+    <a href="#ai">🤖 AI</a>
+    <a href="#contact">📸 إنستغرام</a>
+    <button onclick="toggleDark()">🌙 Dark Mode</button>
+</div>
+
+<div class="main">
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Hyundai Ioniq</h1>
+    <p>
+        الايونك الافضل بلا منازع<strong>Odai Hamza Sharaf</strong>.
+    </p>
+</div>
+
+<!-- INTRO -->
+<section id="intro">
+    <h2>مقدمة عن المشروع</h2>
+    <p style="text-align:center;max-width:700px;margin:auto;">
+        يهدف هذا الموقع إلى تقديم معلومات شاملة حول السيارات الحديثة الصديقة للبيئة،
+        مع التركيز على سيارة Hyundai Ioniq ومقارنتها مع سيارات منافسة.
+    </p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>نبذة عن Hyundai Ioniq</h2>
+    <p style="text-align:center;max-width:700px;margin:auto;">
+        تعتبر Hyundai Ioniq من السيارات الرائدة في فئة السيارات الهجينة والكهربائية،
+        حيث تجمع بين التصميم العصري، الأداء الجيد، والكفاءة العالية في استهلاك الطاقة.
+    </p>
+    <img class="car-img" src="https://cdn.motor1.com/images/mgl/kZz8P/s1/hyundai-ioniq-2023.jpg">
+</section>
+
+<!-- CARDS -->
+<section id="compare">
+    <h2>السيارات المشمولة في المقارنة</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>Hyundai Ioniq</h3>
+            <p>كهربائية / هايبرد – مناسبة للاستخدام اليومي – تصميم داخلي مريح.</p>
+            <p><strong>السعر التقريبي:</strong> 32,000 دولار</p>
+        </div>
+
+        <div class="card">
+            <h3>Tesla Model 3</h3>
+            <p>كهربائية بالكامل – أداء عالي – تسارع قوي.</p>
+            <p><strong>السعر التقريبي:</strong> 40,000 دولار</p>
+        </div>
+
+        <div class="card">
+            <h3>Toyota Prius</h3>
+            <p>شهيرة بالاعتمادية العالية – توفير الوقود.</p>
+            <p><strong>السعر التقريبي:</strong> 30,000 دولار</p>
+        </div>
+<div class="card">
+            <h3>ford fusion</h3>
+            <p>شهيرة بالاعتمادية العالية – غساله وتبقى الاسوئ .</p>
+            <p><strong>السعر التقريبي:</strong> 30,000 دولار</p>
+        </div>
+    </div>
+
+    <!-- TABLE -->
+    <h2>جدول المقارنة الشاملة</h2>
+    <table>
+        <tr>
+            <th>الميزة</th>
+            <th>Hyundai Ioniq</th>
+            <th>Tesla Model 3</th>
+            <th>Toyota Prius</th>
+            <th>ford fusion</th>
+        </tr>
+        <tr>
+            <td>نوع المحرك</td>
+            <td>هجينة / كهربائية</td>
+            <td>كهربائية</td>
+            <td>هجينة</td>
+            <td>غسالة</td>
+        </tr>
+        <tr>
+            <td>قوة الأداء</td>
+            <td>جيد جداً</td>
+            <td>عالي جداً</td>
+            <td>متوسط</td>
+            <td>اذا مشت منيح</td>
+        </tr>
+        <tr>
+            <td>استهلاك الوقود</td>
+            <td>اقتصادي</td>
+            <td>لا يوجد</td>
+            <td>اقتصادي جداً</td>
+            <td>اقتصادي جداً</td>
+        </tr>
+        <tr>
+            <td>تكلفة الصيانة</td>
+            <td>منخفضة</td>
+            <td>متوسطة</td>
+            <td>منخفضة</td>
+            <td>غالي على الفاضي</td>
+        </tr>
+        <tr>
+            <td>السعر</td>
+            <td>25,000$</td>
+            <td>40,000$</td>
+            <td>30,000$</td>
+            <td>30,000$</td>
+        </tr>
+    </table>
+</section>
+
+<!-- IMAGE GALLERY -->
+<section id="gallery">
+    <h2>صور وتعريف</h2>
+    <div class="cards">
+        <div class="card">
+            <img class="user-img" src="https://instagram.famm3-2.fna.fbcdn.net/v/t1.15752-9/615262882_2277262026091010_6435908717495164088_n.jpg?stp=dst-jpg_p480x480_tt6&_nc_cat=103&ccb=7-5&_nc_sid=0024fc&_nc_ohc=aQ27O_uq_ykQ7kNvwFUCax4&_nc_oc=AdkdWRajEN62Vx1NkYcEVgqtSRG5EkJJ1n34qKk8lM1vsv0SSQsyizL9nKbyXgtPT_U&_nc_zt=23&_nc_ht=instagram.famm3-2.fna&oh=03_Q7cD4QEMDniDBk32eylBSaLhZa3X-0pDAoteoYA0ltWyyNLggw&oe=6993A97A" alt="صورة عدي">
+            <img class="user-img" src="https://scontent.famm3-2.fna.fbcdn.net/v/t1.15752-9/615037619_913484637871658_4024642881522014467_n.png?_nc_cat=107&ccb=1-7&_nc_sid=0024fc&_nc_ohc=TKpaL6pxYokQ7kNvwHg7_AP&_nc_oc=Adl1toLndPBjH5aqkSOAdzQnYd2aLqzNX1KCEpkBarHConNYfmChnbV5sm3iQeO-dE8&_nc_ad=z-m&_nc_cid=1341&_nc_zt=23&_nc_ht=scontent.famm3-2.fna&oh=03_Q7cD4QH8ANUVqBrwdW5zzah2lnoFBIU3wInOU0EiqlP72XMdSw&oe=6993A817" alt="صورة عدي">
+            <div class="caption">odai sharaf</div>
+        </div>
+        <div class="card">
+            <img class="car-pic" src="https://scontent.famm3-2.fna.fbcdn.net/v/t1.15752-9/614367369_1560692718538361_6391655336610288988_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=106&ccb=1-7&_nc_sid=0024fc&_nc_ohc=Bdzz9XHlupcQ7kNvwFs4zdn&_nc_oc=AdkEghWcw76ySCdFs5k-OZU19GQOOGDGyK5vEuRrdzkvIYnBYTNGjnsgB30W2aLwGvk&_nc_ad=z-m&_nc_cid=1341&_nc_zt=23&_nc_ht=scontent.famm3-2.fna&oh=03_Q7cD4QGvhzYduD0EuqFvzUlqlO1bNYI7pbB5S6P_VOQ0UCmDsQ&oe=69939965" alt="سيارة Ioniq">
+            <img class="car-pic" src="https://scontent.famm3-1.fna.fbcdn.net/v/t1.15752-9/618147870_1239886284683097_1367213793053473086_n.jpg?stp=dst-jpg_p480x480_tt6&_nc_cat=108&ccb=1-7&_nc_sid=0024fc&_nc_ohc=Plf6HCbBnzwQ7kNvwEcVNVW&_nc_oc=AdlYlJ2BdqsVOd0Ml6suLc2gmEWq4pmpBfJuTq8j-KnImmoxhbjbVgZ4UACn-7OWdOg&_nc_ad=z-m&_nc_cid=1341&_nc_zt=23&_nc_ht=scontent.famm3-1.fna&oh=03_Q7cD4QHm6hExNsNFOsxgG-fenEOsch_wE7Bw5DcC3C3AvD_JVA&oe=69937E32" alt="سيارة Ioniq">
+            <div class="caption">هذه سيارتي المفضلة – السبب حبي لها هو الأداء والتصميم العصري</div>
+        </div>
+        <div class="card">
+            <img class="car-pic" src="https://scontent.famm3-2.fna.fbcdn.net/v/t1.15752-9/617977288_1405925737926195_2598830288369252045_n.png?stp=dst-png_p480x480&_nc_cat=102&ccb=1-7&_nc_sid=0024fc&_nc_ohc=gah6VRMnYwUQ7kNvwE5H-Qa&_nc_oc=Adnq6oIJdLyOZ_kgsfPuhAjnp_v_QMbb2zASayYrt8lzB6j3UkjJqJtxQGD_ly0fhRM&_nc_ad=z-m&_nc_cid=1341&_nc_zt=23&_nc_ht=scontent.famm3-2.fna&oh=03_Q7cD4QE2-qNWR_A_WBi1rxQem1zwZiUfcBhs-GY7lR40scjnKw&oe=699380C0" alt="سيارة Ioniq">
+            <img class="car-pic" src="https://scontent.famm3-1.fna.fbcdn.net/v/t1.15752-9/614481541_2093840268018057_6152394816156463888_n.png?stp=dst-png_s480x480&_nc_cat=109&ccb=1-7&_nc_sid=0024fc&_nc_ohc=S47Smw2d7vgQ7kNvwHOhIP-&_nc_oc=AdnJ3WJddFk5qcdxtKM24fQG9f8K4IuSLNrd3Hq5ANeB17dDUU2rc9SVmdhsodhLkjE&_nc_ad=z-m&_nc_cid=1341&_nc_zt=23&_nc_ht=scontent.famm3-1.fna&oh=03_Q7cD4QF476IWIehGXMVVBgGHh8Lce60xKlxIUVFxOXeeydP_Aw&oe=69938A95" alt="سيارة Ioniq">
+            <div class="caption">هذه احد تعديل السياره – </div>
+        </div>
+    </div>
+</section>
+
+<!-- AI CHAT -->
+<section id="ai">
+    <h2>اسأل الذكاء الاصطناعي 🤖</h2>
+
+    <div class="chatbox">
+        <div class="chat-messages" id="chat">
+            <div class="msg ai">🤖 مرحبًا! أنا المساعد الذكي لموقع Odai، اسألني أي شيء.</div>
+        </div>
+        <input type="text" id="question" placeholder="اكتب سؤالك هنا واضغط Enter">
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>تواصل معي</h2>
+
+    <div style="text-align:center; margin-bottom:15px;">
+        <p><strong>الهاتف:</strong> 0787080007</p>
+        <p><strong>البريد الإلكتروني:</strong> odai@example.com</p>
+    </div>
+
+    <div style="text-align:center;">
+        <a href="https://www.instagram.com/_3.hkl"
+           target="_blank"
+           style="
+           display:inline-block;
+           padding:16px 40px;
+           background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af);
+           color:white;
+           text-decoration:none;
+           border-radius:35px;
+           font-size:17px;
+           font-weight:bold;
+           ">
+           📸 Instagram @_3.hkl
+        </a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>
+        © 2026 – Smart Car Project  
+        <br>
+        Designed & Developed by <strong>Odai Hamza Sharaf</strong>
+    </p>
+</footer>
+
+</div>
+
+<script>
+function toggleDark(){
+    document.body.classList.toggle("dark");
+}
+
+const chat = document.getElementById("chat");
+const input = document.getElementById("question");
+
+input.addEventListener("keypress",function(e){
+    if(e.key === "Enter"){
+        const q = input.value;
+        if(q.trim()==="") return;
+
+        chat.innerHTML += `<div class="msg user">🧑 ${q}</div>`;
+        input.value="";
+
+        let answer = "هذا سؤال ممتاز! هذا الموقع مشروع شخصي لعدي شرف يدمج السيارات والذكاء الاصطناعي.";
+
+        if(q.includes("اسمك")) answer = "اسمي Odai Smart AI، المساعد الذكي لموقع Odai Hamza Sharaf.";
+        if(q.includes("المشروع")) answer = "المشروع يتحدث عن السيارات الكهربائية وبالأخص Hyundai Ioniq.";
+        if(q.includes("تواصل")) answer = "تقدر تتواصل مع Odai عبر إنستغرام @_3.hkl أو الهاتف 0787080007";
+
+        chat.innerHTML += `<div class="msg ai">🤖 ${answer}</div>`;
+        chat.scrollTop = chat.scrollHeight;
+    }
+});
+</script>
+
+</body>
+</html>
